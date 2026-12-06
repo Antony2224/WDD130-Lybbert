@@ -377,34 +377,39 @@ footer {
         overflow-wrap: anywhere;
     }
 
-   footer {
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-}
+    footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        padding: 15px 4%;
+    }
 
     .footer-company h2 {
         grid-column: 1 / -1;
         grid-row: 1;
+        margin: 0;
+        line-height: 1.2;
     }
-    
+
     .footer-links a:first-child {
         grid-column: 1;
         grid-row: 2;
-        justify-self: center;
+        justify-self: end;
     }
-    
+
     .footer-links a:last-child {
         grid-column: 2;
         grid-row: 2;
-        justify-self: center;
-    }
-    
-    .footer-company p {
-        grid-column: 1 / -1;
-        grid-row: 3;
+        justify-self: start;
     }
 
     .footer-links a {
         padding: 8px 15px;
     }
+
+    .footer-company p {
+        grid-column: 1 / -1;
+        grid-row: 3;
+        margin: 5px 0 0;
+    }
+}
 }
