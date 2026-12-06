@@ -268,12 +268,17 @@ footer {
     border-top: 3px solid var(--gold);
     padding: 25px 6%;
     text-align: center;
+    position: relative;
 }
 
 .footer-links {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: absolute;
+    left: 6%;
+    right: 6%;
+    top: 25px;
 }
 
 .footer-links a {
@@ -291,7 +296,7 @@ footer {
 
 .footer-company h2 {
     font-size: 2rem;
-    margin: 15px 0 0;
+    margin: 0;
 }
 
 .footer-company p {
@@ -357,6 +362,11 @@ footer {
         padding: 12px;
         font-size: 0.85rem;
         overflow-wrap: anywhere;
+    }
+
+    .footer-links {
+        position: static;
+        margin-bottom: 15px;
     }
 
     .footer-links a {
