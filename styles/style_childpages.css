@@ -268,17 +268,14 @@ footer {
     border-top: 3px solid var(--gold);
     padding: 25px 6%;
     text-align: center;
-    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    align-items: center;
 }
 
-.footer-links {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: absolute;
-    left: 6%;
-    right: 6%;
-    top: 25px;
+.footer-links,
+.footer-company {
+    display: contents;
 }
 
 .footer-links a {
@@ -290,18 +287,34 @@ footer {
     transition: background-color 0.3s;
 }
 
+.footer-links a:first-child {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+}
+
+.footer-links a:last-child {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+}
+
 .footer-links a:hover {
     background-color: var(--crimson);
 }
 
 .footer-company h2 {
+    grid-column: 2;
+    grid-row: 1;
     font-size: 2rem;
     margin: 0;
 }
 
 .footer-company p {
+    grid-column: 1 / -1;
+    grid-row: 2;
     font-size: 0.85rem;
-    margin: 5px 0;
+    margin: 10px 0 0;
     color: var(--gold);
 }
 
@@ -364,9 +377,31 @@ footer {
         overflow-wrap: anywhere;
     }
 
-    .footer-links {
-        position: static;
-        margin-bottom: 15px;
+   footer {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+    .footer-company h2 {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+    
+    .footer-links a:first-child {
+        grid-column: 1;
+        grid-row: 2;
+        justify-self: center;
+    }
+    
+    .footer-links a:last-child {
+        grid-column: 2;
+        grid-row: 2;
+        justify-self: center;
+    }
+    
+    .footer-company p {
+        grid-column: 1 / -1;
+        grid-row: 3;
     }
 
     .footer-links a {
